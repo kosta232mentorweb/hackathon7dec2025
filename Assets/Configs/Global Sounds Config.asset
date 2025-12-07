@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d1a312730c8438a9a0ce6aafab01687, type: 3}
+  m_Name: Global Sounds Config
+  m_EditorClassIdentifier: Assembly-CSharp::Core.Sounds.SoundsConfig
+  AudioGroupContainers:
+    _serializedList:
+    - Key: 0
+      Value:
+        _assetReference:
+          m_AssetGUID: 62f4dba35273f4085876f62f3c7d58e1
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+  _musicAudioMixerGroup: {fileID: -7847826023052455722, guid: 6ddaec71eceed4a29a06b115ca889046, type: 2}
+  _sfxAudioMixerGroup: {fileID: 2584420877181827490, guid: 6ddaec71eceed4a29a06b115ca889046, type: 2}

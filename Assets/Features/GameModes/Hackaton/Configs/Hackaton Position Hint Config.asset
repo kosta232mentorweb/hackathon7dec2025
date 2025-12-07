@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7d91ab7318442e9aa97eb9d2302f85, type: 3}
+  m_Name: Hackaton Position Hint Config
+  m_EditorClassIdentifier: Assembly-CSharp::Features.GameModes.RightPosition.RightPositionHintConfig
+  <HintMaterial>k__BackingField: {fileID: 2100000, guid: b8a79df4c8a824ccd9cd9ab2d3803913, type: 2}
+  <HintPrefab>k__BackingField: {fileID: 511747033804960640, guid: bc64d04f8da884155bb352ae08997cb5, type: 3}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7988764824cf4dd68d37499cc68df784, type: 3}
+  m_Name: Hackaton Game Config
+  m_EditorClassIdentifier: Assembly-CSharp::Features.GameModes.RightPosition.RightPositionGameConfig
+  <CorrectPlaceSortingOrder>k__BackingField: -2
+  <DefaultSortingOrder>k__BackingField: -3
+  <FreezeTimerTimeInSeconds>k__BackingField: 10
+  <AdditionalTimeInSeconds>k__BackingField: 30
+  <BlinkMaterial>k__BackingField: {fileID: 2100000, guid: d30bf30531a584979a293ef56006bbb7, type: 2}
+  <ShowHandForHintAmount>k__BackingField: 3
+  <EndLevelEffect>k__BackingField: {fileID: 688503619630334016, guid: c56c7f4ed26ad490c86159ca1fdbc049, type: 3}
+  <SoundAddressableGroup>k__BackingField:
+    SoundsGroupName: 1
+    Config:
+      _assetReference:
+        m_AssetGUID: 6e9e4f93c77e24cc0995118d9c9f7e39
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0

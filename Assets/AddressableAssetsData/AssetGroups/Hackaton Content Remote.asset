@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Hackaton Content Remote
+  m_EditorClassIdentifier: 
+  m_GroupName: Hackaton Content Remote
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 6cbbb564344b74002a65725801fd3b73
+  m_SerializeEntries: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 62fcb6a1d5aea4ac4ab2908d54bf325e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 9cf958e74658045f68c17cebac1b94d4, type: 2}
+    - {fileID: 11400000, guid: 31fd78dd821b348b39473c73283f81be, type: 2}

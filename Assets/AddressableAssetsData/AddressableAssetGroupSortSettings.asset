@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dea69d41f90c6ea4fa55c27c1d60c145, type: 3}
+  m_Name: AddressableAssetGroupSortSettings
+  m_EditorClassIdentifier: 
+  sortOrder:
+  - 7d3404372ce2e4d8b92ac162c255d224
+  - 3a015d69b9a084e769d13bb3053b62a5
+  - 6cbbb564344b74002a65725801fd3b73
+  - e896bf96d064149f5b97d57b0b338090
+  - 6db351da706da44e7831ad758af02139
+  - fc34e157d030445e69b012e0d4d46100
+  - 664fa9914b30f4bf7bfda6d54e2ecb07
